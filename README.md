@@ -32,12 +32,12 @@
 - 使用过采样技术平衡三类样本
 
 ### 项目文件
-- [模型评估报告](./03_模型评估报告.pdf)
-- [标注规范](./02_标注规范.pdf)
+- [模型评估报告](./3_电商评论情感分类--训练及模型评估报告.docx)
+- [标注规范](./1_电商商品评论情感分析标注规范.docx)
 
 ### 运行截图
-![数据统计图](./images/数据统计表.csv)
-![混淆矩阵](./images/混淆矩阵.png)
+![数据统计图](./images/产品评论情感分析/数据统计表.csv)
+![混淆矩阵](./images/产品评论情感分析/混淆矩阵.png)
 
 ## 三、项目二：图像内容识别模型评估
 
@@ -66,7 +66,7 @@
 | 背景/容器干扰 | 2 | 7.4% |
 
 ### Bad Case示例
-![Bad Case示例](./images/bad_cases_mapped_20260610_111043.csv)
+![Bad Case示例](./images/图像识别模型评估/批量测试--修正后/bad_cases_mapped_20260610_111043.csv)
 
 ### 改进建议
 - 花卉更换专用模型
@@ -74,7 +74,7 @@
 - 增加置信度阈值（<50%输出“不确定”）
 
 ## 四、联系方式
-- GitHub：https://github.com/shanghuanhuan87
+- GitHub：[https://github.com/shanghuanhuan87](https://github.com/shanghuanhuan87/My-AI-Portfolio)
 - 邮箱：2550261974@qq.com
 
 ## 五、项目总结
