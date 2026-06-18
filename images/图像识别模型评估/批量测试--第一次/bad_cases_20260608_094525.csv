@@ -1,0 +1,95 @@
+﻿filename,category,expected,predicted,confidence,is_correct,top1_label,top1_confidence,top2_label,top2_confidence,top3_label,top3_confidence
+老虎-001.jpeg,老虎,tiger,"tiger, Panthera tigris",0.842781842,FALSE,"tiger, Panthera tigris",0.842781842,tiger cat,0.152493209,"jaguar, panther, Panthera onca, Felis onca",0.001515966
+老虎-002.jpeg,老虎,tiger,"tiger, Panthera tigris",0.955208957,FALSE,"tiger, Panthera tigris",0.955208957,tiger cat,0.040823866,"jaguar, panther, Panthera onca, Felis onca",0.000582428
+老虎-003.jpeg,老虎,tiger,"tiger, Panthera tigris",0.831989229,FALSE,"tiger, Panthera tigris",0.831989229,tiger cat,0.160833195,"jaguar, panther, Panthera onca, Felis onca",0.002191677
+老虎-004.jpeg,老虎,tiger,"tiger, Panthera tigris",0.930828094,FALSE,"tiger, Panthera tigris",0.930828094,tiger cat,0.065825842,zebra,0.000386431
+老虎-005.jpeg,老虎,tiger,"tiger, Panthera tigris",0.948474348,FALSE,"tiger, Panthera tigris",0.948474348,tiger cat,0.041446783,"leopard, Panthera pardus",0.001747009
+老虎-006.jpeg,老虎,tiger,"tiger, Panthera tigris",0.906033576,FALSE,"tiger, Panthera tigris",0.906033576,tiger cat,0.090644531,"jaguar, panther, Panthera onca, Felis onca",0.001830506
+老虎-007.jpeg,老虎,tiger,"tiger, Panthera tigris",0.915371299,FALSE,"tiger, Panthera tigris",0.915371299,tiger cat,0.077292994,"jaguar, panther, Panthera onca, Felis onca",0.003435529
+老虎-008.jpeg,老虎,tiger,"tiger, Panthera tigris",0.945137143,FALSE,"tiger, Panthera tigris",0.945137143,tiger cat,0.051145252,"jaguar, panther, Panthera onca, Felis onca",0.001015153
+老虎-009.jpeg,老虎,tiger,"tiger, Panthera tigris",0.942017436,FALSE,"tiger, Panthera tigris",0.942017436,tiger cat,0.05373561,"jaguar, panther, Panthera onca, Felis onca",0.001408976
+老虎-010.jpeg,老虎,tiger,"tiger, Panthera tigris",0.910215795,FALSE,"tiger, Panthera tigris",0.910215795,tiger cat,0.028374841,zebra,0.007731158
+老虎-011.jpeg,老虎,tiger,"tiger, Panthera tigris",0.822487593,FALSE,"tiger, Panthera tigris",0.822487593,tiger cat,0.157128185,"jaguar, panther, Panthera onca, Felis onca",0.008054839
+老虎-012.png,老虎,tiger,"tiger, Panthera tigris",0.872160971,FALSE,"tiger, Panthera tigris",0.872160971,tiger cat,0.123073548,"jaguar, panther, Panthera onca, Felis onca",0.001703095
+老虎-013.jpg,老虎,tiger,"tiger, Panthera tigris",0.915624142,FALSE,"tiger, Panthera tigris",0.915624142,tiger cat,0.076893158,"jaguar, panther, Panthera onca, Felis onca",0.002114326
+老虎-014.jpeg,老虎,tiger,"tiger, Panthera tigris",0.847058296,FALSE,"tiger, Panthera tigris",0.847058296,tiger cat,0.13878499,"jaguar, panther, Panthera onca, Felis onca",0.003347756
+老虎-015.png,老虎,tiger,"tiger, Panthera tigris",0.567979276,FALSE,"tiger, Panthera tigris",0.567979276,tiger cat,0.395138651,chainlink fence,0.009051297
+鸡-001.jpeg,鸡,chicken,hen,0.801603854,FALSE,hen,0.801603854,cock,0.185964525,partridge,0.007958884
+鸡-002.jpeg,鸡,chicken,cock,0.82793653,FALSE,cock,0.82793653,hen,0.115044594,partridge,0.029461514
+鸡-003.jpeg,鸡,chicken,crane,0.983079672,FALSE,crane,0.983079672,bustard,0.004371768,flamingo,0.002368286
+鸡-004.jpeg,鸡,chicken,hen,0.520904899,FALSE,hen,0.520904899,cock,0.4744865,partridge,0.002333269
+鸡-005.jpeg,鸡,chicken,"Samoyed, Samoyede",0.14874512,FALSE,"Samoyed, Samoyede",0.14874512,Great Pyrenees,0.110297047,Pomeranian,0.066469438
+鸡-006.jpeg,鸡,chicken,hen,0.829625845,FALSE,hen,0.829625845,cock,0.08265762,crate,0.013922027
+鸡-007.jpg,鸡,chicken,cock,0.980347037,FALSE,cock,0.980347037,hen,0.01764988,partridge,0.000806786
+鸡-008.jpg,鸡,chicken,hen,0.971388936,FALSE,hen,0.971388936,cock,0.023915598,partridge,0.001336979
+鸡-009.jpeg,鸡,chicken,hen,0.911356449,FALSE,hen,0.911356449,partridge,0.051960595,cock,0.020832377
+鸡-010.jpg,鸡,chicken,hen,0.61948204,FALSE,hen,0.61948204,cock,0.334484279,partridge,0.032893147
+鸡-011.jpeg,鸡,chicken,hen,0.916363955,FALSE,hen,0.916363955,cock,0.042154122,partridge,0.009913228
+鸡-012.jpeg,鸡,chicken,partridge,0.280615956,FALSE,partridge,0.280615956,"brambling, Fringilla montifringilla",0.088723309,croquet ball,0.045305945
+鸡-013.jpeg,鸡,chicken,hen,0.751458108,FALSE,hen,0.751458108,cock,0.213111773,partridge,0.022959227
+鸡-014.jpeg,鸡,chicken,cock,0.808311105,FALSE,cock,0.808311105,hen,0.186205387,partridge,0.002804427
+鸡-015.jpeg,鸡,chicken,hen,0.962751746,FALSE,hen,0.962751746,partridge,0.013122986,cock,0.005063224
+鸡-016.jpeg,鸡,chicken,cock,0.851673305,FALSE,cock,0.851673305,hen,0.084751152,partridge,0.033113465
+鸡-017.jpeg,鸡,chicken,hen,0.947021544,FALSE,hen,0.947021544,cock,0.046449084,partridge,0.001778651
+鸡-018.jpeg,鸡,chicken,cock,0.757183552,FALSE,cock,0.757183552,hen,0.101062082,"handkerchief, hankie, hanky, hankey",0.024307182
+鸡-019.jpg,鸡,chicken,hen,0.306964844,FALSE,hen,0.306964844,partridge,0.235419735,cock,0.177240044
+鸡-020.jpeg,鸡,chicken,cock,0.914748609,FALSE,cock,0.914748609,hen,0.053623635,partridge,0.011612191
+鸭-001.jpg,鸭,duck,drake,0.525943041,FALSE,drake,0.525943041,goose,0.117276557,hen,0.017704045
+鸭-002.jpg,鸭,duck,drake,0.829300225,FALSE,drake,0.829300225,"red-breasted merganser, Mergus serrator",0.133622259,goose,0.025558548
+鸭-003.jpg,鸭,duck,drake,0.944360852,FALSE,drake,0.944360852,goose,0.028079163,"red-breasted merganser, Mergus serrator",0.006667389
+鸭-004.png,鸭,duck,drake,0.857940972,FALSE,drake,0.857940972,goose,0.078741737,"red-breasted merganser, Mergus serrator",0.014688575
+鸭-005.jpeg,鸭,duck,"lakeside, lakeshore",0.323488861,FALSE,"lakeside, lakeshore",0.323488861,otter,0.132398516,beaver,0.04034422
+鸭-006.jpeg,鸭,duck,"red-breasted merganser, Mergus serrator",0.241564035,FALSE,"red-breasted merganser, Mergus serrator",0.241564035,"American coot, marsh hen, mud hen, water hen, Fulica americana",0.156527683,drake,0.059857301
+鸭-007.jpeg,鸭,duck,drake,0.677019536,FALSE,drake,0.677019536,goose,0.131916448,"lakeside, lakeshore",0.097288385
+鸭-008.jpeg,鸭,duck,"European gallinule, Porphyrio porphyrio",0.850569308,FALSE,"European gallinule, Porphyrio porphyrio",0.850569308,"American coot, marsh hen, mud hen, water hen, Fulica americana",0.112387367,drake,0.003087303
+鸭-009.jpg,鸭,duck,goose,0.798308849,FALSE,goose,0.798308849,"lakeside, lakeshore",0.083467953,pelican,0.036453862
+鸭-010.jpeg,鸭,duck,goose,0.379703194,FALSE,goose,0.379703194,drake,0.163243532,hen,0.109204642
+鹅-004.jpeg,鹅,goose,pelican,0.955416799,FALSE,pelican,0.955416799,"black stork, Ciconia nigra",0.005842682,"American egret, great white heron, Egretta albus",0.005812402
+花卉-001.jpeg,花卉,flower,"lakeside, lakeshore",0.064130627,FALSE,"lakeside, lakeshore",0.064130627,"valley, vale",0.047799919,palace,0.046055902
+花卉-002.jpeg,花卉,flower,vase,0.173405886,FALSE,vase,0.173405886,"pot, flowerpot",0.066095971,"hip, rose hip, rosehip",0.038579367
+花卉-003.jpg,花卉,flower,"pot, flowerpot",0.065775312,FALSE,"pot, flowerpot",0.065775312,"greenhouse, nursery, glasshouse",0.023396544,"ear, spike, capitulum",0.013750855
+花卉-004.jpeg,花卉,flower,"pot, flowerpot",0.6140908,FALSE,"pot, flowerpot",0.6140908,vase,0.080077946,daisy,0.010795012
+花卉-005.jpeg,花卉,flower,hair slide,0.096846044,FALSE,hair slide,0.096846044,"pot, flowerpot",0.042453498,shower cap,0.025375113
+花卉-006.jpeg,花卉,flower,"pot, flowerpot",0.079973213,FALSE,"pot, flowerpot",0.079973213,daisy,0.021823943,"ear, spike, capitulum",0.0160296
+花卉-007.jpeg,花卉,flower,"pot, flowerpot",0.932023466,FALSE,"pot, flowerpot",0.932023466,"greenhouse, nursery, glasshouse",0.008797595,golf ball,0.00307251
+花卉-008.jpeg,花卉,flower,"cliff, drop, drop-off",0.109891139,FALSE,"cliff, drop, drop-off",0.109891139,"lakeside, lakeshore",0.078787602,"valley, vale",0.078360595
+花卉-009.jpeg,花卉,flower,hummingbird,0.497585565,FALSE,hummingbird,0.497585565,jacamar,0.285116017,bee eater,0.07759767
+花卉-010.jpeg,花卉,flower,cabbage butterfly,0.017029472,FALSE,cabbage butterfly,0.017029472,"sulphur butterfly, sulfur butterfly",0.010509101,hummingbird,0.009591079
+花卉-011.jpeg,花卉,flower,cabbage butterfly,0.017029472,FALSE,cabbage butterfly,0.017029472,"sulphur butterfly, sulfur butterfly",0.010509101,hummingbird,0.009591079
+考拉-001.jpeg,考拉,koala,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.995444775,FALSE,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.995444775,wombat,0.003360457,"wallaby, brush kangaroo",3.67E-05
+考拉-002.jpeg,考拉,koala,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.997569144,FALSE,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.997569144,wombat,0.001528884,"indri, indris, Indri indri, Indri brevicaudatus",4.61E-05
+考拉-003.jpeg,考拉,koala,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.992474854,FALSE,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.992474854,wombat,0.00510403,"titi, titi monkey",0.00013316
+考拉-004.jpeg,考拉,koala,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.995114326,FALSE,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.995114326,wombat,0.003211577,"indri, indris, Indri indri, Indri brevicaudatus",8.20E-05
+考拉-005.jpeg,考拉,koala,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.995376468,FALSE,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",0.995376468,wombat,0.003205495,"wallaby, brush kangaroo",4.76E-05
+豹子-001.jpeg,豹子,leopard,"jaguar, panther, Panthera onca, Felis onca",0.985889077,FALSE,"jaguar, panther, Panthera onca, Felis onca",0.985889077,"leopard, Panthera pardus",0.01295724,"cheetah, chetah, Acinonyx jubatus",0.000231739
+豹子-002.jpeg,豹子,leopard,"cheetah, chetah, Acinonyx jubatus",0.997977555,FALSE,"cheetah, chetah, Acinonyx jubatus",0.997977555,"leopard, Panthera pardus",0.000960615,"jaguar, panther, Panthera onca, Felis onca",0.000396535
+豹子-003.jpg,豹子,leopard,"leopard, Panthera pardus",0.938539088,FALSE,"leopard, Panthera pardus",0.938539088,"jaguar, panther, Panthera onca, Felis onca",0.054738626,"cheetah, chetah, Acinonyx jubatus",0.004111486
+豹子-004.jpg,豹子,leopard,"cheetah, chetah, Acinonyx jubatus",0.997903824,FALSE,"cheetah, chetah, Acinonyx jubatus",0.997903824,"leopard, Panthera pardus",0.000682637,"jaguar, panther, Panthera onca, Felis onca",0.00048279
+豹子-005.jpeg,豹子,leopard,"cheetah, chetah, Acinonyx jubatus",0.988930166,FALSE,"cheetah, chetah, Acinonyx jubatus",0.988930166,"leopard, Panthera pardus",0.006779532,"jaguar, panther, Panthera onca, Felis onca",0.002270218
+豹子-006.jpeg,豹子,leopard,"jaguar, panther, Panthera onca, Felis onca",0.95294565,FALSE,"jaguar, panther, Panthera onca, Felis onca",0.95294565,"leopard, Panthera pardus",0.04389758,"cheetah, chetah, Acinonyx jubatus",0.001784012
+狗-001.jpeg,狗,dog,golden retriever,0.593863308,FALSE,golden retriever,0.593863308,Labrador retriever,0.351387233,kuvasz,0.007997414
+狗-002.jpeg,狗,dog,Pomeranian,0.558831871,FALSE,Pomeranian,0.558831871,"Samoyed, Samoyede",0.292418927,keeshond,0.054596648
+狗-003.jpg,狗,dog,golden retriever,0.83018595,FALSE,golden retriever,0.83018595,Labrador retriever,0.083370425,Chesapeake Bay retriever,0.010589196
+狗-004.png,狗,dog,golden retriever,0.973330379,FALSE,golden retriever,0.973330379,"cocker spaniel, English cocker spaniel, cocker",0.004640602,tennis ball,0.002353397
+狗-005.jpeg,狗,dog,golden retriever,0.978445768,FALSE,golden retriever,0.978445768,Labrador retriever,0.003737374,"Irish setter, red setter",0.002225976
+狗-006.jpeg,狗,dog,bull mastiff,0.595972002,FALSE,bull mastiff,0.595972002,boxer,0.127257064,"American Staffordshire terrier, Staffordshire terrier, American pit bull terrier, pit bull terrier",0.102996871
+老鼠-001.jpeg,老鼠,mouse,weasel,0.229347989,FALSE,weasel,0.229347989,mink,0.178570405,"fox squirrel, eastern fox squirrel, Sciurus niger",0.173327193
+老鼠-002.jpeg,老鼠,mouse,hare,0.652631402,FALSE,hare,0.652631402,"wood rabbit, cottontail, cottontail rabbit",0.194866955,"Angora, Angora rabbit",0.078242786
+老鼠-003.jpeg,老鼠,mouse,"guinea pig, Cavia cobaya",0.904782534,FALSE,"guinea pig, Cavia cobaya",0.904782534,mink,0.009491263,hamster,0.006555069
+老鼠-004.jpeg,老鼠,mouse,hamster,0.418451309,FALSE,hamster,0.418451309,mink,0.051618569,"guinea pig, Cavia cobaya",0.047363598
+老鼠-005.jpeg,老鼠,mouse,mink,0.155577227,FALSE,mink,0.155577227,"polecat, fitch, foulmart, foumart, Mustela putorius",0.079412624,"grey fox, gray fox, Urocyon cinereoargenteus",0.053260434
+猫-001.jpeg,猫,cat,tiger cat,0.601859689,FALSE,tiger cat,0.601859689,"tabby, tabby cat",0.219574407,Egyptian cat,0.08518368
+猫-002.jpeg,猫,cat,Egyptian cat,0.654386044,FALSE,Egyptian cat,0.654386044,tiger cat,0.174404219,"tabby, tabby cat",0.069059193
+猫-003.jpeg,猫,cat,Persian cat,0.381260365,FALSE,Persian cat,0.381260365,Egyptian cat,0.266413927,"tabby, tabby cat",0.05201631
+熊猫-001.jpeg,熊猫,panda,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.997260094,FALSE,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.997260094,"lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",0.0009605,"ice bear, polar bear, Ursus Maritimus, Thalarctos maritimus",0.000336683
+熊猫-002.jpeg,熊猫,panda,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.967020869,FALSE,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.967020869,"ice bear, polar bear, Ursus Maritimus, Thalarctos maritimus",0.011579734,"lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",0.007026939
+熊猫-003.jpeg,熊猫,panda,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.975366235,FALSE,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.975366235,"ice bear, polar bear, Ursus Maritimus, Thalarctos maritimus",0.009762847,"lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",0.001644732
+熊猫-004.jpeg,熊猫,panda,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.992782712,FALSE,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.992782712,"lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",0.001372402,"sloth bear, Melursus ursinus, Ursus ursinus",0.001318789
+熊猫-005.jpeg,熊猫,panda,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.99485153,FALSE,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",0.99485153,"lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",0.000818614,"ice bear, polar bear, Ursus Maritimus, Thalarctos maritimus",0.000648212
+鹿-001.jpeg,长颈鹿,giraffe,gazelle,0.331069887,FALSE,gazelle,0.331069887,zebra,0.24405475,"impala, Aepyceros melampus",0.116296239
+鹿-002.jpeg,长颈鹿,giraffe,zebra,0.563363969,FALSE,zebra,0.563363969,"leopard, Panthera pardus",0.083032347,"impala, Aepyceros melampus",0.05264103
+鹿-003.jpeg,长颈鹿,giraffe,gazelle,0.288659573,FALSE,gazelle,0.288659573,zebra,0.252525538,"impala, Aepyceros melampus",0.167444006
+鹿-004.jpeg,长颈鹿,giraffe,zebra,0.438544452,FALSE,zebra,0.438544452,gazelle,0.140861377,"impala, Aepyceros melampus",0.104373351
+鹿-005.jpeg,长颈鹿,giraffe,gazelle,0.486707658,FALSE,gazelle,0.486707658,"impala, Aepyceros melampus",0.172504634,zebra,0.152856529
+鹿-006.jpeg,长颈鹿,giraffe,gazelle,0.42449668,FALSE,gazelle,0.42449668,"impala, Aepyceros melampus",0.343016624,hartebeest,0.043640997
+鹿-007.jpeg,长颈鹿,giraffe,gazelle,0.794342518,FALSE,gazelle,0.794342518,"impala, Aepyceros melampus",0.198797286,hartebeest,0.006275729

@@ -1,0 +1,28 @@
+﻿filename,category,expected,raw_predicted,mapped_predicted,confidence,is_correct,top1_label,top1_confidence,top2_label,top2_confidence,top3_label,top3_confidence
+鸡-003.jpeg,鸡,chicken,crane,crane,0.9830796718597412,False,crane,0.9830796718597412,bustard,0.004371768329292536,flamingo,0.0023682855535298586
+鸡-005.jpeg,鸡,chicken,"Samoyed, Samoyede","Samoyed, Samoyede",0.1487451195716858,False,"Samoyed, Samoyede",0.1487451195716858,Great Pyrenees,0.11029704660177231,Pomeranian,0.06646943837404251
+鸭-005.jpeg,鸭,duck,"lakeside, lakeshore","lakeside, lakeshore",0.32348886132240295,False,"lakeside, lakeshore",0.32348886132240295,otter,0.13239851593971252,beaver,0.04034421965479851
+鹅-004.jpeg,鹅,goose,pelican,pelican,0.9554167985916138,False,pelican,0.9554167985916138,"black stork, Ciconia nigra",0.005842681508511305,"American egret, great white heron, Egretta albus",0.005812401883304119
+花卉-001.jpeg,花卉,flower,"lakeside, lakeshore","lakeside, lakeshore",0.06413062661886215,False,"lakeside, lakeshore",0.06413062661886215,"valley, vale",0.04779991880059242,palace,0.04605590179562569
+花卉-002.jpeg,花卉,flower,vase,vase,0.17340588569641113,False,vase,0.17340588569641113,"pot, flowerpot",0.06609597057104111,"hip, rose hip, rosehip",0.038579367101192474
+花卉-003.jpg,花卉,flower,"pot, flowerpot","pot, flowerpot",0.0657753124833107,False,"pot, flowerpot",0.0657753124833107,"greenhouse, nursery, glasshouse",0.02339654415845871,"ear, spike, capitulum",0.013750854879617691
+花卉-004.jpeg,花卉,flower,"pot, flowerpot","pot, flowerpot",0.6140908002853394,False,"pot, flowerpot",0.6140908002853394,vase,0.08007794618606567,daisy,0.01079501211643219
+花卉-005.jpeg,花卉,flower,hair slide,hair slide,0.09684604406356812,False,hair slide,0.09684604406356812,"pot, flowerpot",0.042453497648239136,shower cap,0.025375112891197205
+花卉-006.jpeg,花卉,flower,"pot, flowerpot","pot, flowerpot",0.07997321337461472,False,"pot, flowerpot",0.07997321337461472,daisy,0.0218239426612854,"ear, spike, capitulum",0.01602960005402565
+花卉-007.jpeg,花卉,flower,"pot, flowerpot","pot, flowerpot",0.9320234656333923,False,"pot, flowerpot",0.9320234656333923,"greenhouse, nursery, glasshouse",0.008797595277428627,golf ball,0.003072509542107582
+花卉-008.jpeg,花卉,flower,"cliff, drop, drop-off","cliff, drop, drop-off",0.1098911389708519,False,"cliff, drop, drop-off",0.1098911389708519,"lakeside, lakeshore",0.07878760248422623,"valley, vale",0.07836059480905533
+花卉-009.jpeg,花卉,flower,hummingbird,hummingbird,0.49758556485176086,False,hummingbird,0.49758556485176086,jacamar,0.2851160168647766,bee eater,0.07759767025709152
+花卉-010.jpeg,花卉,flower,cabbage butterfly,cabbage butterfly,0.017029471695423126,False,cabbage butterfly,0.017029471695423126,"sulphur butterfly, sulfur butterfly",0.010509100742638111,hummingbird,0.00959107931703329
+花卉-011.jpeg,花卉,flower,cabbage butterfly,cabbage butterfly,0.017029471695423126,False,cabbage butterfly,0.017029471695423126,"sulphur butterfly, sulfur butterfly",0.010509100742638111,hummingbird,0.00959107931703329
+老鼠-001.jpeg,老鼠,mouse,weasel,weasel,0.22934798896312714,False,weasel,0.22934798896312714,mink,0.17857040464878082,"fox squirrel, eastern fox squirrel, Sciurus niger",0.17332719266414642
+老鼠-002.jpeg,老鼠,mouse,hare,hare,0.652631402015686,False,hare,0.652631402015686,"wood rabbit, cottontail, cottontail rabbit",0.19486695528030396,"Angora, Angora rabbit",0.07824278622865677
+老鼠-003.jpeg,老鼠,mouse,"guinea pig, Cavia cobaya","guinea pig, Cavia cobaya",0.9047825336456299,False,"guinea pig, Cavia cobaya",0.9047825336456299,mink,0.009491262957453728,hamster,0.006555069237947464
+老鼠-004.jpeg,老鼠,mouse,hamster,hamster,0.41845130920410156,False,hamster,0.41845130920410156,mink,0.05161856859922409,"guinea pig, Cavia cobaya",0.04736359789967537
+老鼠-005.jpeg,老鼠,mouse,mink,mink,0.15557722747325897,False,mink,0.15557722747325897,"polecat, fitch, foulmart, foumart, Mustela putorius",0.07941262423992157,"grey fox, gray fox, Urocyon cinereoargenteus",0.0532604344189167
+鹿-001.jpeg,长颈鹿,giraffe,gazelle,gazelle,0.3310698866844177,False,gazelle,0.3310698866844177,zebra,0.24405474960803986,"impala, Aepyceros melampus",0.11629623919725418
+鹿-002.jpeg,长颈鹿,giraffe,zebra,zebra,0.5633639693260193,False,zebra,0.5633639693260193,"leopard, Panthera pardus",0.08303234726190567,"impala, Aepyceros melampus",0.05264103040099144
+鹿-003.jpeg,长颈鹿,giraffe,gazelle,gazelle,0.28865957260131836,False,gazelle,0.28865957260131836,zebra,0.25252553820610046,"impala, Aepyceros melampus",0.16744400560855865
+鹿-004.jpeg,长颈鹿,giraffe,zebra,zebra,0.43854445219039917,False,zebra,0.43854445219039917,gazelle,0.140861377120018,"impala, Aepyceros melampus",0.10437335073947906
+鹿-005.jpeg,长颈鹿,giraffe,gazelle,gazelle,0.4867076575756073,False,gazelle,0.4867076575756073,"impala, Aepyceros melampus",0.17250463366508484,zebra,0.15285652875900269
+鹿-006.jpeg,长颈鹿,giraffe,gazelle,gazelle,0.42449668049812317,False,gazelle,0.42449668049812317,"impala, Aepyceros melampus",0.3430166244506836,hartebeest,0.043640997260808945
+鹿-007.jpeg,长颈鹿,giraffe,gazelle,gazelle,0.7943425178527832,False,gazelle,0.7943425178527832,"impala, Aepyceros melampus",0.1987972855567932,hartebeest,0.006275728810578585

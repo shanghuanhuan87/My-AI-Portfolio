@@ -1,0 +1,14 @@
+﻿text,true_label,pred_label
+裙子特别透，内裤看得一清二楚。,Negative,Positive
+裙摆稍微有点透，需要穿浅色内裤。,Neutral,Positive
+跟图片完全不是一回事，色差大到离谱。,Negative,Positive
+夏天穿稍微厚了一点，春秋穿更合适。,Neutral,Positive
+做工还行，有线头但能接受，这个价位算正常水平。,Neutral,Positive
+洗了一次有一点点缩水，但还能穿。,Neutral,Positive
+穿了一周有点起毛球，不算严重。,Neutral,Positive
+颜色比较挑肤色，白皮穿好看，黄皮一般。,Neutral,Positive
+收腰效果一般，没有模特图那么显瘦。,Neutral,Positive
+版型有问题，穿上整个人像水桶。,Negative,Positive
+腰带质感一般，换自己的腰带更好看。,Neutral,Positive
+我162cm穿到小腿肚，再高几厘米会更好。,Neutral,Positive
+洗了之后严重褪色，把其他衣服都染了。,Negative,Positive
